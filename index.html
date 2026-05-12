@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NH Banquet Hall – A/C Convention</title>
+  <meta
+    name="description"
+    content="NH Banquet Hall – A/C Convention, a modern fully air-conditioned venue for weddings, nikah ceremonies, family events, and formal gatherings."
+  />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+ 
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#hero" class="brand" aria-label="Go to top of page">
+        <img src="logo.png" alt="NH Banquet Hall logo" />
+        <span>NH Banquet Hall</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Open navigation menu"
+      >
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navMenu" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#images">Images</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="nav-book-btn">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-card hero-text">
+          <p class="eyebrow">Elegant, Spacious and Fully Air-Conditioned Venue</p>
+          <h1>Celebrate your special moments at NH Banquet Hall – A/C Convention</h1>
+          <p class="hero-description">
+            A spacious, fully air-conditioned venue for unforgettable celebrations, hosting up to 500 guests — perfect for weddings, nikah ceremonies, corporate events and family gatherings.
+          </p>
+          
+
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+            <a href="#images" class="btn btn-secondary">Explore Images</a>
+          </div>
+        </div>
+
+        <div class="hero-card hero-image">
+          <img src="hall1.jpg" alt="NH Banquet Hall stage" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title">About the Hall</h2>
+          <p class="section-subtitle">
+            A clean, elegant event space for intimate and large-scale occasions.
+          </p>
+        </div>
+
+        <div class="highlights">
+          <article class="highlight-box">
+            <h3>500</h3>
+            <p>Maximum Guests</p>
+          </article>
+
+          <article class="highlight-box">
+            <h3>1–2</h3>
+            <p>Stage Options</p>
+          </article>
+
+          <article class="highlight-box">
+            <h3>Dining</h3>
+            <p>Dedicated Dining Area</p>
+          </article>
+
+          <article class="highlight-box">
+            <h3>A/C</h3>
+            <p>Fully Air-Conditioned</p>
+          </article>
+        </div>
+
+        <div class="about-grid">
+
+  <!-- Introduction -->
+  <article class="info-card">
+    <h3>Introduction</h3>
+
+    <p>
+      Welcome to NH Banquet Hall – A/C Convention, With space for up to 
+      <strong>500 guests</strong>, our fully air-conditioned venue blends 
+      <strong>spacious elegance with modern comfort</strong>, making it the 
+      perfect spot for your biggest moments at 
+      <strong>reasonable and flexible prices</strong>.
+    </p>
+
+    <p>
+      <strong>From nikah ceremonies and weddings to corporate gatherings and family celebrations</strong>, 
+      NH Banquet Hall is designed to host every occasion with style and ease. 
+      Our venue features 
+      <strong>dedicated dining spaces, a well-designed stage, guest-friendly facilities and smooth event support</strong> 
+      so everything runs just the way you imagined.
+    </p>
+
+    <p>
+      And of course, we’ve got 
+      <strong>stunning lighting and elegant décor that make every corner picture-perfect — ideal for those Insta-worthy moments you'll want to capture and share.</strong>
+      Because at NH Banquet Hall, every celebration deserves to look as amazing as it feels!
+    </p>
+
+  </article>
+
+  <!-- Video -->
+  <div class="info-card video-card">
+
+    <video controls playsinline preload="metadata" poster="hall1.jpg">
+      <source src="hall-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  </div>
+
+</div>
+
+          <article class="info-card">
+            <h3>Suitable Events</h3>
+            <p>
+              Nikah, shaadi, valima, sanchak/manja, haldi, engagements, baat pakki,
+              dua-e-khair, birthdays, formal official functions, mundan, baby shower,
+              gender reveal, bridal shower, and many other special gatherings.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="images">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title">Venue Images</h2>
+          <p class="section-subtitle">
+            Scroll sideways to explore different parts of the venue.
+          </p>
+        </div>
+
+        <div class="gallery-controls" aria-hidden="true">
+          <button class="gallery-btn" id="scrollLeft" type="button">←</button>
+          <button class="gallery-btn" id="scrollRight" type="button">→</button>
+        </div>
+
+        <div
+          class="gallery-row"
+          id="galleryRow"
+          tabindex="0"
+          aria-label="Scrollable image gallery"
+        >
+          <article class="gallery-card">
+            <img src="entrance.jpg" alt="Banquet hall entrance" />
+            <div class="gallery-card-content">
+              <h3>Entrance</h3>
+              <p>Main entrance to the venue.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="hall1.jpg" alt="Main hall view one" />
+            <div class="gallery-card-content">
+              <h3>Main Hall</h3>
+              <p>Spacious layout for major events.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="hall2.jpg" alt="Hall seating view" />
+            <div class="gallery-card-content">
+              <h3>Sitting Area</h3>
+              <p>Comfortable guest seating arrangement.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="hall3.jpg" alt="Main hall alternate view" />
+            <div class="gallery-card-content">
+              <h3>Hall View</h3>
+              <p>Another perspective of the event area.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="elevator.jpg" alt="Elevator area for accessibility" />
+            <div class="gallery-card-content">
+              <h3>Elevator</h3>
+              <p>Easy lift access for guests.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="dining_entrance.jpg" alt="Dining entrance area" />
+            <div class="gallery-card-content">
+              <h3>Dining Entrance</h3>
+              <p>Entrance to the dining section.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="dining1.jpg" alt="Dining area view one" />
+            <div class="gallery-card-content">
+              <h3>Dining Area</h3>
+              <p>Dedicated space for dining and service.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="dining2.jpg" alt="Dining area setup" />
+            <div class="gallery-card-content">
+              <h3>Dining Setup</h3>
+              <p>Organized arrangement for guest comfort.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="dining3.jpg" alt="Dining hall wide view" />
+            <div class="gallery-card-content">
+              <h3>Dining Hall</h3>
+              <p>Spacious layout for food service.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="dining4.jpg" alt="Dining area alternate view" />
+            <div class="gallery-card-content">
+              <h3>Dining Space</h3>
+              <p>Hand wash area for guests.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="stage1.jpg" alt="Stage setup one" />
+            <div class="gallery-card-content">
+              <h3>Stage 1</h3>
+              <p>Elegant stage setup for ceremonies.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="stage2.jpg" alt="Stage setup two" />
+            <div class="gallery-card-content">
+              <h3>Stage 2</h3>
+              <p>Alternative stage arrangement.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="stage3.jpg" alt="Stage decor view" />
+            <div class="gallery-card-content">
+              <h3>Stage View</h3>
+              <p>Decor and presentation area.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   <section class="section" id="booking">
+  <div class="container booking-grid">
+
+    <article class="calendar-card">
+      <h2 class="section-title">Availability</h2>
+
+      <div class="calendar-header">
+        <button id="prevMonth" type="button" aria-label="Previous month">‹</button>
+        <div class="calendar-month" id="monthYear">Month Year</div>
+        <button id="nextMonth" type="button" aria-label="Next month">›</button>
+      </div>
+
+      <div class="calendar-days" aria-hidden="true">
+        <div>Sun</div>
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+      </div>
+
+      <div
+        class="calendar-dates"
+        id="calendarDates"
+        aria-label="Availability calendar"
+      ></div>
+
+      <div class="calendar-legend">
+        <span class="legend-item">
+          <span class="legend-box legend-box-booked"></span>
+          Booked
+        </span>
+        <span class="legend-item">
+          <span class="legend-box legend-box-today"></span>
+          Today
+        </span>
+      </div>
+    </article>
+
+    <article class="form-card">
+      <h2 class="section-title">Booking Request</h2>
+      <p class="section-subtitle">
+        Fill in your details and preferred event information.
+      </p>
+
+      <form id="bookingForm" novalidate>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="eventType">Event Type</label>
+          <select id="eventType" name="eventType" required>
+            <option value="">Select an event</option>
+            <option value="Nikah">Nikah</option>
+            <option value="Shaadi">Shaadi</option>
+            <option value="Valima">Valima</option>
+            <option value="Sanchak / Manja">Sanchak / Manja</option>
+            <option value="Haldi">Haldi</option>
+            <option value="Engagement">Engagement</option>
+            <option value="Baat Pakki">Baat Pakki</option>
+            <option value="Dua-e-Khair">Dua-e-Khair</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Formal Official Function">Formal Official Function</option>
+            <option value="Mundan">Mundan</option>
+            <option value="Baby Shower">Baby Shower</option>
+            <option value="Gender Reveal">Gender Reveal</option>
+            <option value="Bridal Shower">Bridal Shower</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group hidden" id="otherEventWrapper">
+          <label for="otherEvent">Please mention the event</label>
+          <input
+            type="text"
+            id="otherEvent"
+            name="otherEvent"
+            placeholder="Example: Get-together"
+          />
+        </div>
+
+        <!-- ORIGINAL DATE FIELD -->
+        <div class="form-group">
+          <label for="eventDate">Preferred Event Date</label>
+          <input
+            type="date"
+            id="eventDate"
+            name="eventDate"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="eventTime">Preferred Event Time</label>
+          <select id="eventTime" name="eventTime" required>
+            <option value="">Select event time</option>
+            <option value="Morning">Morning</option>
+            <option value="Afternoon">Afternoon</option>
+            <option value="Evening">Evening</option>
+            <option value="Full Day">Full Day</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <input
+            type="number"
+            id="guests"
+            name="guests"
+            min="1"
+            max="500"
+            placeholder="Maximum 500"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="stages">Number of Stages</label>
+          <select id="stages" name="stages" required>
+            <option value="">Select stage option</option>
+            <option value="1">1 Stage</option>
+            <option value="2">2 Stages</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="labour">Labour / Service Staff</label>
+          <select id="labour" name="labour" required>
+            <option value="">Select an option</option>
+            <option value="Waiters">Waiters</option>
+            <option value="Butler">Butler</option>
+            <option value="Both">Both</option>
+            <option value="None">None</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Additional Notes</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Add any details you want to mention"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit-btn">
+          Submit Booking Request
+        </button>
+
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+
+      </form>
+    </article>
+
+  </div>
+</section>
+
+    <section class="section" id="location">
+      <div class="container location-grid">
+        <article class="map-card">
+          <h2 class="section-title">Location</h2>
+          <p class="section-subtitle">venue address.</p>
+
+          <iframe
+            class="map-frame"
+            title="NH Banquet Hall location on map"
+            src="https://www.google.com/maps?q=NH+BANQUETS(A%2FC),+7+Tombs+Road,+Alkapur,+Near+Wings+of+Wonder+School&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </article>
+
+        <article class="info-card">
+          <h2 class="section-title">Address</h2>
+          <p>
+            NH BANQUETS (A/C)<br />
+            7 Tombs Road, Alkapur,<br />
+            Near Wings of Wonder School
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <strong>Nearby Landmark:</strong>
+              <span>Near Wings of Wonder School</span>
+            </div>
+            <div class="contact-item">
+              <strong>Location:</strong>
+              <span>7 Tombs Road, Alkapur</span>
+            </div>
+            <div class="contact-item">
+              <strong>Accessibility:</strong>
+              <span>Fully air-conditioned venue with elevator access</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Reach out directly for bookings and event inquiries :)
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+  <article class="contact-card">
+    <h3>Mohammed Ifteqhar Ahmed</h3>
+    <p><a href="tel:+916301963486">6301963486</a></p>
+  </article>
+
+  <article class="contact-card">
+    <h3>Mohammed Fareed Ahmed</h3>
+    <p><a href="tel:+919573735268">9573735268</a></p>
+  </article>
+
+  <article class="contact-card">
+    <h3>WhatsApp</h3>
+    <p>
+      <a href="https://wa.me/916301963486" target="_blank" rel="noopener noreferrer">
+        Chat on WhatsApp
+      </a>
+    </p>
+  </article>
+
+  <article class="contact-card">
+    <h3>Instagram</h3>
+    <p>
+      <a href="https://www.instagram.com/nhbanquets/" target="_blank" rel="noopener noreferrer">
+        @nhbanquets
+      </a>
+    </p>
+  </article>
+
+</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© NH Banquet Hall – A/C Convention. All rights reserved.</p>
+    </div>
+  </footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
